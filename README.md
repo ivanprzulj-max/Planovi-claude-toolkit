@@ -39,6 +39,7 @@ plana* u uputama.
 | `predlosci/gradovi/_PREDLOZAK/` | radni direktorij novog grada |
 | `skripte/` | instalacija (Windows/macOS/Linux), pakiranje skillova u .zip, izrada uputa u .docx |
 | `docs/` | upute za korištenje |
+| `LICENCE` | licencija EUPL-1.2 (službeni engleski tekst) |
 
 ## Kanonske podloge (SharePoint, site EUProjekti)
 `LIFE 2021-2027/LIFE 2023-CET-LOCAL-ESCALATE/2_Planovi/1_Karlovac/`
@@ -52,3 +53,25 @@ Podaci gradova, planovi, Master tablice i Power BI projekti gradova **ne idu u o
 1. Master tablica je jedini izvor brojčane istine — ispravak ide **prvo u Master, pa u plan**.
 2. Master mijenja samo `pgh-podaci`, samo uz izričito odobrenje, nikad spremanjem kroz `openpyxl`.
 3. Gradovi su strogo odvojeni; Karlovac je predložak logike, ne izvor brojki.
+
+## Licencija
+
+```
+Copyright © 2026 REGEA — Regionalna energetsko-klimatska agencija Sjeverozapadne Hrvatske
+Licensed under the EUPL
+```
+
+Skillovi, agenti, predlošci, skripte i dokumentacija u ovom repozitoriju dostupni su pod **Javnom licencijom
+Europske unije, v. 1.2 (European Union Public Licence, EUPL-1.2)**. Puni tekst na engleskom je u datoteci
+[`LICENCE`](LICENCE); tekst iste vrijednosti na hrvatskom i ostalim službenim jezicima Europske unije objavljen je u
+prilogu Provedbene odluke Komisije (EU) 2017/863: <https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:32017D0863>.
+
+Ukratko: paket smijete koristiti, mijenjati i dijeliti. Tko dijeli izvornu ili izmijenjenu inačicu, dijeli je pod
+istom licencijom (ili licencijom koju EUPL navodi kao kompatibilnu), uz izvorni kod, i zadržava obavijesti o
+autorskom pravu i licenciji. Paket se daje „kakav jest”, bez jamstava. Mjerodavan je tekst licencije, ne ovaj sažetak.
+
+Licencija se odnosi na sadržaj ovog repozitorija. Podaci gradova, planovi, Master tablice i Power BI projekti gradova
+nisu u repozitoriju.
+
+Opcionalni skill u mapi `skills-opcionalno/graphify/` djelo je trećih osoba pod licencijom Apache-2.0 (vidi `LICENSE`
+i `NOTICE` u toj mapi).

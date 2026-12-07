@@ -12,6 +12,8 @@
 - Skill upisan u `README.md`, `CLAUDE.md` i upute (`docs/UPUTE_ZA_KORISTENJE.md` i `.docx`, verzija 1.1.1);
   `reference/sharepoint-lokacije.md`: redak za Power BI projekt.
 - `.gitignore`: `**/.pbi/` i `*.pbix`.
+- Licencija: **EUPL-1.2**, nositelj prava REGEA — datoteka `LICENCE` (službeni engleski tekst) i odjeljak „Licencija”
+  u `README.md`. Opcionalni skill `graphify` djelo je trećih osoba i ostaje pod vlastitom licencijom (Apache-2.0).
 
 ## 1.1 — 2026-12-07
 - Veza sa **scenarijskim dashboardom** Plana grijanja i hlađenja. Dashboard (motor u Master tablici, lokalna
