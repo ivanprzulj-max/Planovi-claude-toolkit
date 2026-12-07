@@ -41,4 +41,9 @@ upiši je u `gradovi/<grad>/ODLUKE.md` (datum · kapija · odluka · tko).
 - `hc-scenario-analysis` — scenariji, LCOH, optimizacija, KPI (koriste tehnički i financijski agent).
 - `revizija-dokumenata` — forenzička revizija (koristi kontrolor; može se zvati i samostalno).
 - `formatiranje-studije` — REGEA Word predložak i provjera formatiranja (koristi pisac).
+- `pgh-scenarijski-dashboard` — scenarijski dashboard (interaktivni alat za sastanke s gradom: motor u Masteru,
+  web-aplikacija, karta, preslika) **nije u ovom repozitoriju**, nego u `ivanprzulj-max/Plan_G-H_Dashboard`.
+  Skill kaže kako ga preuzeti i kada ga raditi (nakon K2). Ne piši dashboard iznova i ne kopiraj njegov kod
+  ovamo. Listove `DB_*` u Master upisuje skripta dashboarda — uz isto izričito odobrenje i zapis u `LOG_IZMJENA`
+  kao za svaki drugi upis u Master.
 - Opcionalno (`skills-opcionalno/`): `project-graph` + `graphify` — graf znanja nad mapom projekta.

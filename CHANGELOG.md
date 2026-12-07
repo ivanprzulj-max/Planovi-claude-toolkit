@@ -1,5 +1,16 @@
 # Evidencija izmjena
 
+## 1.1 — 2026-12-07
+- Veza sa **scenarijskim dashboardom** Plana grijanja i hlađenja. Dashboard (motor u Master tablici, lokalna
+  web-aplikacija, karta širenja CTS-a, objavljiva preslika, naredba `/pgh-dashboard`) održava se u zasebnom
+  repozitoriju [`ivanprzulj-max/Plan_G-H_Dashboard`](https://github.com/ivanprzulj-max/Plan_G-H_Dashboard);
+  u ovaj repozitorij njegov se kod **ne kopira**.
+- Novi skill `pgh-scenarijski-dashboard`: upućuje na taj repozitorij, kaže kada se dashboard radi u lancu (nakon
+  K2), koje ulaze treba od agenata i koja pravila vrijede (podaci grada izvan repozitorija, upis motora u Master
+  samo uz odobrenje i zapis u `LOG_IZMJENA`).
+- `README.md`, `CLAUDE.md` i upute (`docs/UPUTE_ZA_KORISTENJE.md` i `.docx`, verzija 1.1): novi odjeljak odnosno
+  poglavlje *Scenarijski dashboard plana*.
+
 ## 1.0 — 2026-11-02
 - Prva verzija repozitorija.
 - Skillovi preuzeti iz osobne baze I. Pržulja (claude.ai): `hc-plan-creator`, `hc-scenario-analysis`,

@@ -2,7 +2,7 @@
 title: "PGH toolkit — upute za korištenje"
 subtitle: "Skillovi i agenti za izradu, reviziju i analitiku Planova grijanja i hlađenja"
 author: "REGEA — Odjel OIE"
-date: "Studeni 2026., verzija 1.0"
+date: "Prosinac 2026., verzija 1.1"
 lang: hr
 toc-title: "Sadržaj"
 ---
@@ -30,6 +30,7 @@ na tri kapije (K1, K2, K3) i odobravate svaki upis u Master tablicu.
 | `pgh-protokol` | zajednička pravila lanca agenata: radni direktorij, shema artefakta, oznake [M]/[P]/[O], kapije, pravila pisanja u Master |
 | `revizija-dokumenata` | forenzička provjera brojki, izračuna, pretpostavki i izvora |
 | `formatiranje-studije` | REGEA Word predložak (Calibri, numerirani naslovi, natpisi) i skripta za provjeru formatiranja |
+| `pgh-scenarijski-dashboard` | veza sa scenarijskim dashboardom plana, koji se održava u zasebnom repozitoriju (poglavlje *Scenarijski dashboard plana*) |
 
 Opcionalno (`skills-opcionalno/`): `project-graph` i `graphify` — graf znanja nad mapom projekta
 (*iz kojeg dokumenta je ovaj broj?*).
@@ -123,7 +124,8 @@ Najjednostavnije i najpouzdanije: ništa se ne instalira, sve se učitava iz map
 3. Claude Code automatski učitava `CLAUDE.md`, skillove iz `.claude/skills/` i agente iz
    `.claude/agents/`.
 4. Provjera: upišite `/agents` — morate vidjeti sedam `pgh-*` agenata. Upišite
-   *Koje skillove imaš za planove grijanja i hlađenja?* — Claude mora navesti pet skillova.
+   *Koje skillove imaš za planove grijanja i hlađenja?* — Claude mora navesti skillove iz tablice na početku
+   ovih uputa.
 
 ## Način 2 — Claude Code, instalacija na korisničku razinu
 
@@ -235,6 +237,40 @@ uvijek: **Master → radni plan → primjerak za isporuku**.
 
 > Primijeni formatiranje-studije na `plan/Plan_G&H_<grad>.docx` i pokreni provjeru.
 
+# Scenarijski dashboard plana
+
+Uz plan se može izraditi **scenarijski dashboard**: interaktivni alat za sastanke s gradom i dionicima.
+Klizačima se mijenjaju stopa energetske obnove, širenje centraliziranog toplinskog sustava i angažman mjera,
+a dashboard odmah pokazuje pokrivenost potreba obnovljivim izvorima, ulaganja po nositelju, trošak topline i
+kartu širenja toplinske mreže. Brojke računa Master tablica grada, u dodatnim listovima `DB_*` koji samo
+čitaju postojeće listove.
+
+Dashboard **nije dio ovog paketa**. Kod, upute i naredba za Claude Code održavaju se u zasebnom repozitoriju,
+da postoji samo jedna, provjerena inačica pravila izračuna:
+<https://github.com/ivanprzulj-max/Plan_G-H_Dashboard>
+
+| Korak | Što napraviti |
+|---|---|
+| 1 | Klonirati repozitorij **izvan OneDrivea**: `git clone https://github.com/ivanprzulj-max/Plan_G-H_Dashboard.git C:\repos\Plan_G-H_Dashboard` |
+| 2 | Dvoklik na `Postavi.cmd`: stvara Python okruženje i na izmišljenom gradu prolazi cijeli postupak; mora završiti sa šest kvačica i porukom *Sve radi* |
+| 3 | Otvoriti tu mapu u Claude Codeu i napisati `/pgh-dashboard <grad>`: Claude vodi kroz odluke, gradnju motora na kopiji Master tablice, kartu i objavu |
+
+Treba: Windows, Microsoft Excel (desktop), Python 3.12 ili noviji, Git i Claude Code.
+
+**Kada:** nakon kapije K2, kad su u Master tablici mjere, troškovi i ciljni scenarij. Za kartu trebaju GIS
+slojevi iz prostorne analize (`pgh-prostorni`): toplinska mreža, lokacije i trase mjera, zone širenja.
+
+**Pravila su ista kao za plan:**
+
+- Podaci grada ne ulaze ni u jedan repozitorij: definicija grada, parametri, karta i preslika žive u mapi grada
+  na SharePointu.
+- Upis motora u kanonsku Master tablicu je izmjena Mastera: popis izmjena, vaše izričito odobrenje, sigurnosna
+  kopija, zapis u `LOG_IZMJENA`. Gradnja i provjere rade se na kopiji izvan OneDrivea.
+- Nakon svake revizije Master tablice motor se gradi ponovno, a preslika objavljuje iznova.
+- Dashboard je alat za usporedbu scenarija i razgovor s dionicima, ne zamjena za proračune u planu.
+
+U ovom paketu skill `pgh-scenarijski-dashboard` samo upućuje Claudea na taj repozitorij i na ova pravila.
+
 # Zlatna pravila
 
 1. **Master tablica je jedini izvor brojčane istine.** Svaka brojka u planu mora se dati pratiti
@@ -288,4 +324,7 @@ K3  pgh-kontrolor presuda (0 blokirajućih)
                   (samo uz odobrenje)
 
 Ispravak: Master -> radni plan -> primjerak za isporuku
+
+Dashboard: zaseban repozitorij Plan_G-H_Dashboard
+           Postavi.cmd -> /pgh-dashboard <grad>
 ```

@@ -16,11 +16,23 @@ claude
 U Claude Codeu: `/agents` → mora prikazati sedam `pgh-*` agenata. Detalji i alternative (Claude Desktop,
 claude.ai) su u uputama.
 
+## Scenarijski dashboard (zaseban repozitorij)
+Interaktivni dashboard plana — klizači → preračun u Master tablici grada → grafovi, ulaganja i karta širenja
+CTS-a; lokalna web-aplikacija i objavljiva preslika — **nije u ovom repozitoriju**. Kod, upute i naredba
+`/pgh-dashboard` održavaju se na jednom mjestu:
+**[ivanprzulj-max/Plan_G-H_Dashboard](https://github.com/ivanprzulj-max/Plan_G-H_Dashboard)**
+```powershell
+git clone https://github.com/ivanprzulj-max/Plan_G-H_Dashboard.git C:\repos\Plan_G-H_Dashboard
+```
+Zatim dvoklik na `Postavi.cmd` i, u Claude Codeu otvorenom u toj mapi, `/pgh-dashboard <grad>`. Kada ga u lancu
+raditi (nakon K2) i koja pravila vrijede: skill `pgh-scenarijski-dashboard` i poglavlje *Scenarijski dashboard
+plana* u uputama.
+
 ## Sadržaj
 | Mapa | Što |
 |---|---|
 | `CLAUDE.md` | upute glavnoj sesiji: lanac agenata, kapije K1–K3, nepovrediva pravila |
-| `.claude/skills/` | `hc-plan-creator`, `hc-scenario-analysis`, `pgh-protokol`, `revizija-dokumenata`, `formatiranje-studije` |
+| `.claude/skills/` | `hc-plan-creator`, `hc-scenario-analysis`, `pgh-protokol`, `revizija-dokumenata`, `formatiranje-studije`, `pgh-scenarijski-dashboard` (veza s repozitorijem dashboarda) |
 | `.claude/agents/` | `pgh-podaci`, `pgh-tehnicki`, `pgh-financijski`, `pgh-pravnik`, `pgh-prostorni` (GIS), `pgh-pisac`, `pgh-kontrolor` |
 | `skills-opcionalno/` | `project-graph`, `graphify` (graf znanja nad mapom projekta) |
 | `reference/` | SharePoint lokacije kanonskih podloga; lekcije iz izrade Plana Karlovac |
