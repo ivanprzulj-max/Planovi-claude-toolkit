@@ -14,6 +14,8 @@
 - `.gitignore`: `**/.pbi/` i `*.pbix`.
 - Licencija: **EUPL-1.2**, nositelj prava REGEA — datoteka `LICENCE` (službeni engleski tekst) i odjeljak „Licencija”
   u `README.md`. Opcionalni skill `graphify` djelo je trećih osoba i ostaje pod vlastitom licencijom (Apache-2.0).
+- `reference/sharepoint-lokacije.md`: site se navodi nazivom, bez web-adrese (repozitorij je javan); dodano kako do
+  datoteka doći po nazivu.
 
 ## 1.1 — 2026-12-07
 - Veza sa **scenarijskim dashboardom** Plana grijanja i hlađenja. Dashboard (motor u Master tablici, lokalna

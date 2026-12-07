@@ -1,7 +1,12 @@
 # SharePoint lokacije — kanonske podloge
 
-Site: **EUProjekti** (`https://regeadoo.sharepoint.com/sites/EUProjekti`)
+Site: **EUProjekti** (SharePoint REGEA-e; web-adresa se ovdje ne navodi jer je repozitorij javan)
 Biblioteka: *Shared Documents* → `LIFE 2021-2027/LIFE 2023-CET-LOCAL-ESCALATE/2_Planovi/`
+
+Kolege s pristupom site nalaze po nazivu na početnoj stranici SharePointa ili rade u lokalno sinkroniziranoj mapi.
+Claude datoteke nalazi preko Microsoft 365 konektora pretragom po nazivu datoteke (provjereno 7. 12. 2026.); prije
+čitanja treba provjeriti da je pogodak na siteu EUProjekti i na putanji iz tablice niže, jer datoteka sličnog naziva
+ima i drugdje.
 
 > Stanje utvrđeno 2. 11. 2026. Ako se datoteke premjeste ili preimenuju, ažurirajte ovu datoteku
 > (i zapišite to u `CHANGELOG.md`).
