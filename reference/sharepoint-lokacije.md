@@ -16,6 +16,7 @@ Biblioteka: *Shared Documents* → `LIFE 2021-2027/LIFE 2023-CET-LOCAL-ESCALATE/
 | Dnevnik verzija | `1_Karlovac/5_Plan_G&H/Radno/VERZIJA.md` | povijest kanona, dvojnike koje se ne smije otvarati, osobitosti Mastera |
 | Komentari radne skupine | `1_Karlovac/5_Plan_G&H/Komentari_radne_skupine/` | primjer obrasca za komentare grada |
 | Prostorna analiza | `1_Karlovac/7_Prostorna_analiza/` i `1_Karlovac/3_GIS&PP/` | primjer rada `pgh-prostorni` |
+| Power BI projekt | `1_Karlovac/4_Power_BI/` | ogledni Power BI izvještaj (`.pbip`) nad Master tablicom, stanje iz kolovoza 2026. (lokacija provjerena 7. 12. 2026.); primjer za skill `pgh-power-bi` — ne kopirati u repozitorij |
 | Radni artefakti agenata | `1_Karlovac/8_Radno/` | primjeri artefakata po shemi protokola (nalazi kontrole, upisi, blokovi) |
 | Prezentacija | `1_Karlovac/6_Plan_G&H_komprimirano/Prezentacija_Plan_GH_Karlovac.pptx` | primjer prezentacije za grad |
 

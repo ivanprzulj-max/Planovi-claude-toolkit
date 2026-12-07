@@ -9,3 +9,6 @@ gradovi/*
 __pycache__/
 dist/
 !.claude/skills/**/assets/*.docx
+# Power BI: predmemorija s učitanim podacima, lokalne postavke i binarni izvještaji
+**/.pbi/
+*.pbix

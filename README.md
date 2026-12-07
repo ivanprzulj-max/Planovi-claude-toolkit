@@ -32,7 +32,7 @@ plana* u uputama.
 | Mapa | Što |
 |---|---|
 | `CLAUDE.md` | upute glavnoj sesiji: lanac agenata, kapije K1–K3, nepovrediva pravila |
-| `.claude/skills/` | `hc-plan-creator`, `hc-scenario-analysis`, `pgh-protokol`, `revizija-dokumenata`, `formatiranje-studije`, `pgh-scenarijski-dashboard` (veza s repozitorijem dashboarda) |
+| `.claude/skills/` | `hc-plan-creator`, `hc-scenario-analysis`, `pgh-protokol`, `revizija-dokumenata`, `formatiranje-studije`, `pgh-scenarijski-dashboard` (veza s repozitorijem dashboarda), `pgh-power-bi` (Power BI izvještaj iz Master tablice; ogledni projekt je na SharePointu) |
 | `.claude/agents/` | `pgh-podaci`, `pgh-tehnicki`, `pgh-financijski`, `pgh-pravnik`, `pgh-prostorni` (GIS), `pgh-pisac`, `pgh-kontrolor` |
 | `skills-opcionalno/` | `project-graph`, `graphify` (graf znanja nad mapom projekta) |
 | `reference/` | SharePoint lokacije kanonskih podloga; lekcije iz izrade Plana Karlovac |
@@ -46,7 +46,7 @@ plana* u uputama.
 - `6_Plan_G&H_komprimirano/Plan_G&H_Karlovac_sazeto.docx` — sažeta verzija (podloga za grad)
 - `5_Plan_G&H/MasterSheet_Karlovac.xlsx` — Master tablica (svaki plan mora imati svoju)
 
-Podaci gradova, planovi i Master tablice **ne idu u ovaj repozitorij** — kanon je na SharePointu.
+Podaci gradova, planovi, Master tablice i Power BI projekti gradova **ne idu u ovaj repozitorij** — kanon je na SharePointu.
 
 ## Tri pravila koja se ne krše
 1. Master tablica je jedini izvor brojčane istine — ispravak ide **prvo u Master, pa u plan**.

@@ -2,7 +2,7 @@
 title: "PGH toolkit — upute za korištenje"
 subtitle: "Skillovi i agenti za izradu, reviziju i analitiku Planova grijanja i hlađenja"
 author: "REGEA — Odjel OIE"
-date: "Prosinac 2026., verzija 1.1"
+date: "Prosinac 2026., verzija 1.1.1"
 lang: hr
 toc-title: "Sadržaj"
 ---
@@ -31,6 +31,7 @@ na tri kapije (K1, K2, K3) i odobravate svaki upis u Master tablicu.
 | `revizija-dokumenata` | forenzička provjera brojki, izračuna, pretpostavki i izvora |
 | `formatiranje-studije` | REGEA Word predložak (Calibri, numerirani naslovi, natpisi) i skripta za provjeru formatiranja |
 | `pgh-scenarijski-dashboard` | veza sa scenarijskim dashboardom plana, koji se održava u zasebnom repozitoriju (poglavlje *Scenarijski dashboard plana*) |
+| `pgh-power-bi` | Power BI izvještaj plana (projekt `.pbip`) koji čita Master tablicu grada: pravila, postupak za novi grad, dijagnostika; ogledni projekt je na SharePointu |
 
 Opcionalno (`skills-opcionalno/`): `project-graph` i `graphify` — graf znanja nad mapom projekta
 (*iz kojeg dokumenta je ovaj broj?*).
@@ -237,6 +238,11 @@ uvijek: **Master → radni plan → primjerak za isporuku**.
 
 > Primijeni formatiranje-studije na `plan/Plan_G&H_<grad>.docx` i pokreni provjeru.
 
+**Power BI izvještaj** (treba Power BI Desktop; otvaranje i *Refresh* radite vi):
+
+> Primijeni pgh-power-bi: izradi Power BI izvještaj Plana za Grad … prema oglednom projektu na
+> SharePointu (`1_Karlovac/4_Power_BI`), pa ključne vrijednosti usporedi s Masterom.
+
 # Scenarijski dashboard plana
 
 Uz plan se može izraditi **scenarijski dashboard**: interaktivni alat za sastanke s gradom i dionicima.
@@ -304,7 +310,7 @@ U ovom paketu skill `pgh-scenarijski-dashboard` samo upućuje Claudea na taj rep
 - Paket se održava na GitHubu. Prijedlog izmjene skilla ili agenta: nova grana i *pull request*,
   uz kratak opis *što i zašto* (npr. nova lekcija iz kontrole nekog plana).
 - Nove lekcije upisujte u `reference/lekcije-karlovac.md` (ili novu datoteku po gradu).
-- Ne stavljajte u repozitorij podatke gradova, Master tablice ni planove — oni žive na SharePointu.
+- Ne stavljajte u repozitorij podatke gradova, Master tablice, planove ni Power BI projekte gradova — oni žive na SharePointu.
 - Svaku promjenu zapišite u `CHANGELOG.md`.
 
 # Prilog — kratki podsjetnik

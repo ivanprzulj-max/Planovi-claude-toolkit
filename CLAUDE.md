@@ -46,4 +46,8 @@ upiši je u `gradovi/<grad>/ODLUKE.md` (datum · kapija · odluka · tko).
   Skill kaže kako ga preuzeti i kada ga raditi (nakon K2). Ne piši dashboard iznova i ne kopiraj njegov kod
   ovamo. Listove `DB_*` u Master upisuje skripta dashboarda — uz isto izričito odobrenje i zapis u `LOG_IZMJENA`
   kao za svaki drugi upis u Master.
+- `pgh-power-bi` — Power BI izvještaj plana (projekt `.pbip`) koji Power Queryjem čita Master tablicu grada.
+  Ogledni projekt **nije u ovom repozitoriju**, nego na SharePointu (`1_Karlovac/4_Power_BI/`, vidi
+  `reference/sharepoint-lokacije.md`); Power BI projekt grada u repozitorij ne ulazi. Otvaranje i *Refresh* u
+  Power BI Desktopu radi korisnik.
 - Opcionalno (`skills-opcionalno/`): `project-graph` + `graphify` — graf znanja nad mapom projekta.
